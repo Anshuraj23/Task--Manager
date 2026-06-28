@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <h1>My Task Manager</h1>
+      <p class="tagline">Stay on top of what matters</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="What do you need to do today?"
+          maxlength="120"
+        />
+        <button id="addBtn">Add Task</button>
+      </div>
+      <p id="errorMsg" class="error hidden">Please enter a task before adding.</p>
+    </section>
+
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Tasks</h2>
+        <span id="taskCount" class="task-count">0 tasks</span>
+      </div>
+
+      <ul id="taskList">
+        <!-- Tasks are rendered by script.js -->
+      </ul>
+
+      <p id="emptyMsg" class="empty-msg">No tasks yet. Add one above to get started.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
